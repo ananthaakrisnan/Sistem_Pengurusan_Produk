@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Pengurusan Produk</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- TAJUK SISTEM -->
+    <header class="header">
+        <h1>Sistem Pengurusan Produk</h1>
+        <button id="darkToggle" class="theme-btn">🌙 Dark Mode</button>
+    </header>
+
+    <!-- BORANG TAMBAH PRODUK -->
+    <section class="form-section">
+        <h2>Tambah Produk</h2>
+        <form id="productForm">
+            <div class="form-group">
+                <label for="name">Nama Produk</label>
+                <input type="text" id="name" placeholder="Masukkan nama produk" required>
+            </div>
+            <div class="form-group">
+                <label for="category">Kategori</label>
+                <input type="text" id="category" placeholder="Masukkan kategori" required>
+            </div>
+            <div class="form-group">
+                <label for="price">Harga (RM)</label>
+                <input type="number" id="price" placeholder="0.00" step="0.01" min="0" required>
+            </div>
+            <button type="submit" class="btn-add">Tambah</button>
+        </form>
+    </section>
+
+    <!-- JADUAL PAPARAN PRODUK -->
+    <section class="table-section">
+        <h2>Senarai Produk</h2>
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nama Produk</th>
+                        <th>Kategori</th>
+                        <th>Harga (RM)</th>
+                        <th>Tindakan</th>
+                    </tr>
+                </thead>
+                <tbody id="productTable">
+                    <!-- Data akan dipaparkan di sini -->
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
